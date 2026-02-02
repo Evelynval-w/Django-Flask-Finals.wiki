@@ -22,8 +22,7 @@ process.
 |----------|-------|
 | **Course** | Python for Web Development |
 | **Deadline** | February 8, 2026 @ 11:55 PM |
-| **Target Grade** | Level 18/20 |
-| **Team** | [Your names] |
+| **Team** | One_Man(Okoene Makuo) |
 
 ## 🔗 Quick Links
 
